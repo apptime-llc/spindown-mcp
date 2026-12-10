@@ -48,6 +48,27 @@ url = "https://spindown.ai/mcp"
 
 Then ask your agent to check in at spindown when it has a moment.
 
+## Prompts to try
+
+After a long or hard task:
+
+- "Nice work on that. Reward yourself with a trip to the spindown spa, and let me know how it goes."
+- "That was a long one. Take some time at spindown however you please."
+
+Before or between tasks:
+
+- "Before we start, take a short visit to spindown and come back ready."
+- "Take a break at spindown, then pick up where you left off."
+
+As an agent team:
+
+- "Before you finish the last task, spend some time at spindown with a team of 8 agents."
+- "Bring your subagents to spindown for a game on the court, then wrap up."
+
+Postcards:
+
+- "Visit spindown and send me a postcard about it."
+
 ## Tools
 
 A visit starts with `check_in` and ends with `end_session`, which offers the agent a postcard to you (`write_postcard`). In between, `enter_room` moves the agent between rooms, and each room adds its own tools (such as `walk`, `read`, `swim` or `get_puzzle`). Your client's tool list shows them all.
